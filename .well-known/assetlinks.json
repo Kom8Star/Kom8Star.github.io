@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.kom8star.runforest",
+    "sha256_cert_fingerprints": ["73:C1:D4:83:A6:A0:77:02:48:6B:20:DC:CB:15:AF:11:3C:78:5F:F9:7A:91:50:7C:A9:8D:E1:2A:D2:E3:BE:7B"]
+  }
+}]
